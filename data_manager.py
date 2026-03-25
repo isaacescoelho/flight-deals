@@ -3,7 +3,7 @@ import requests
 class DataManager:
 
     def __init__(self):
-        self.url = "https://api.sheety.co/58ee6377d2a0a7190fb9b1e4ab0fd54e/flightDeals/prices"
+        self.url = "url"
 
     def update_iata(self, IATA, line):
         update_url = f"{self.url}/{line}"
