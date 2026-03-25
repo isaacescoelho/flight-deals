@@ -3,9 +3,8 @@ import requests
 class FlightManager:
     def __init__(self):
         self.sheet_endpoint = "https://test.api.amadeus.com"
-        key="ToyxWv5eb1ELLpYAWDuTquITEsVbl15M"
-        secret="5qfmPIrIBk3ArKZF"
-        #self.access_token = "xfGfKkl7ozKJihiUGPwXNpY3cW8p"
+        key="key"
+        secret="secret"
 
         access_header = {
             "Content-Type": "application/x-www-form-urlencoded",
