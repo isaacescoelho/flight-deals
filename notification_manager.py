@@ -3,8 +3,8 @@ import ssl
 
 class NotificationManager:
     def __init__(self):
-        self.my_gmail = "caasiautomaton@gmail.com"
-        self.password = "vhsg ixzf aavp zxbh"
+        self.my_gmail = "gmail"
+        self.password = "password"
 
     def send_notification(self, cost, start, end, start_date, end_date):
         context = ssl._create_unverified_context()
